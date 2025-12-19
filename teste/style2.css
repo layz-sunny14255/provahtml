@@ -1,0 +1,151 @@
+.menu{ 
+	background:rgb(197, 196, 197) ;
+	height:15vh ;
+	display: flex;
+	flex-direction: row;
+	text-align: center;
+	
+}
+#logo,#botao,#vendas{
+	flex: 2;
+	background: rgb(149, 152, 157);
+	color: white;
+	margin: 10px;
+	text-align: center;
+	padding: 15px;
+
+}
+#carrinho{
+	flex: 1;
+	background: rgb(149, 152, 157);
+	color: white;
+	text-align: center;
+	display: flex;
+	flex-direction: row;
+	margin: 10px;
+}
+img{
+	display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+#imagem{
+	background: rgb(75, 96, 139);
+	height: 50vh;
+	margin-bottom: 10px;
+
+	
+}
+.conteudo{
+	background: rgb(75, 96, 139) ;
+	height: 50vh;
+	display: flex;
+	flex-direction: row;
+	padding: 15px;
+}
+#f1,#f3{
+	background:rgb(197, 196, 197) ;
+	flex: 1;
+	margin: 10px;
+	margin-bottom: 10px;
+	border-radius: 13px;
+	text-align: center;
+	height: 40vh;
+
+}
+#f2{
+	background:rgb(197, 196, 197) ;
+	flex: 2;
+	border-radius: 13px;
+	justify-content: center;
+	text-align: center;
+	
+}
+.secao{
+	background:rgb(75, 96, 139);
+	height: 80vh;
+	width: 97vw;
+	padding: 15px;
+	margin: 10px;
+	display: flex;
+	justify-content: space-between;
+	text-align: center;
+
+}
+#banner{
+	background:rgb(197, 196, 197) ;
+	height: 60vh;
+	width: 20vw;
+	border-radius: 16px;
+	text-align: center;
+
+}
+#image,#image2,#image1{
+	background:rgb(197, 196, 197) ;
+	height: 15vh;
+	width: 10vw;
+	text-align: center;
+	
+}
+
+#texto{
+	background: rgb(197, 196, 197 );
+	height: 16vh;
+	width: 15vw;
+
+}
+.conteiner{
+	background:rgb(75, 96, 139);
+	height: 70vh;
+	width:100 vw;
+	padding: 20px;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+
+}
+#cubo{
+	background:rgb(197, 196, 197) ;
+	height:23vh ;
+	width: 21vw;
+	text-align: center;
+	border-radius: 30px;
+}
+.rodape{
+	background:rgb(75, 96, 139) ;
+	display: flex;
+	height: 60vh;
+	width: 100vw;
+	padding: 20px;
+	margin: 20px;
+	justify-content: space-between;
+	flex-wrap: wrap;
+
+}
+#r1{
+	background-color:rgb(55, 76, 119) ;
+	height:12vh ;
+	width: 14vw;
+	border-radius:20px ;	
+	text-align: center;
+}
+#r2{
+	background-color:rgb(55, 76, 119) ;
+	height:10vh ;
+	width: 27vw;
+	text-align: center;
+
+}
+#r3{
+	background-color:rgb(55, 76, 119) ;
+	height:30vh ;
+	width: 17vw;
+	text-align: inherit;
+}
+#r4{
+	background-color:rgb(55, 76, 119) ;
+	height:30vh ;
+	width: 17vw;
+	text-align: inherit;
+}
+
